@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>What Should I Wear Today?</title>
+    <meta name="description" content="Practical, plain-English daily prep from the weather" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>What Should I Wear Today?</h1>
+      <p class="tagline">Plain-English guidance for your day based on the weather.</p>
+    </header>
+
+    <main class="container">
+      <section class="location-section" id="location-section">
+        <button id="use-location" class="btn">Use my location</button>
+        <div class="or">or</div>
+        <form id="city-form" class="city-form">
+          <input id="city-input" type="text" placeholder="Enter city (e.g., Seattle)" aria-label="City" />
+          <button type="submit" class="btn">Search</button>
+        </form>
+        <div id="location-status" class="status" aria-live="polite"></div>
+      </section>
+
+      <section id="summary" class="card hidden" aria-live="polite"></section>
+
+      <section id="recommendations" class="grid hidden">
+        <div class="card">
+          <h2>Clothing</h2>
+          <ul id="clothing-list"></ul>
+        </div>
+        <div class="card">
+          <h2>Preparation</h2>
+          <ul id="prep-list"></ul>
+        </div>
+        <div class="card">
+          <h2>Heads-up</h2>
+          <ul id="headsup-list"></ul>
+        </div>
+      </section>
+
+      <section id="details" class="card hidden">
+        <h2>Today at a glance</h2>
+        <div id="details-grid" class="details-grid"></div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <span>Powered by <a href="https://open-meteo.com/" target="_blank" rel="noreferrer noopener">Open‑Meteo</a></span>
+      <span class="sep">•</span>
+      <a href="https://github.com/" target="_blank" rel="noreferrer noopener">Source</a>
+    </footer>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
